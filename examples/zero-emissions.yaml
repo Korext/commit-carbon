@@ -1,0 +1,27 @@
+schema: https://oss.korext.com/commit-carbon/report-schema
+version: "1.0"
+methodology_version: "1.0"
+generated: 2026-04-15T12:00:00Z
+repo:
+  owner: example
+  name: legacy-api
+range:
+  from: 2025-01-01T00:00:00Z
+  to: 2026-04-15T12:00:00Z
+  commits: 500
+ai:
+  assisted_commits: 0
+  percentage: 0.0
+  tools: []
+emissions:
+  region: US
+  grid_intensity_gco2e_per_kwh: 390
+  grid_source: iea_2024
+  total_kgco2e:
+    low: 0.0
+    central: 0.0
+    high: 0.0
+  per_ai_commit_gco2e:
+    low: 0.0
+    central: 0.0
+    high: 0.0

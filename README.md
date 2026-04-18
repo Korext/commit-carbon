@@ -143,6 +143,15 @@ Commit Carbon extends [ai-attestation](https://oss.korext.com/ai-attestation) wi
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). Particularly welcome: methodology improvements, grid data adapters, regional factor refinements, citation updates.
 
+## Feeds
+
+Commit Carbon does not produce an
+RSS feed. Carbon reports are
+per-repository calculations, not
+an event stream. For aggregate
+carbon trends across open source,
+see [AI Code Radar](https://oss.korext.com/radar).
+
 ## Built by
 
 [Korext](https://korext.com) builds AI code governance tools.

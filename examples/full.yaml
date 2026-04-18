@@ -1,0 +1,53 @@
+schema: https://oss.korext.com/commit-carbon/report-schema
+version: "1.0"
+methodology_version: "1.0"
+generated: 2026-04-15T12:00:00Z
+repo:
+  owner: acme-corp
+  name: enterprise-platform
+  url: https://github.com/acme-corp/enterprise-platform
+range:
+  from: 2025-01-01T00:00:00Z
+  to: 2026-04-15T12:00:00Z
+  commits: 2400
+ai:
+  assisted_commits: 840
+  percentage: 35.0
+  tools:
+    - name: GitHub Copilot
+      commit_count: 600
+      tool_type: inline
+      tokens_per_commit: 2500
+    - name: Cursor
+      commit_count: 180
+      tool_type: inline
+      tokens_per_commit: 2500
+    - name: Claude Code
+      commit_count: 60
+      tool_type: agent
+      tokens_per_commit: 7500
+emissions:
+  region: DE
+  grid_intensity_gco2e_per_kwh: 385
+  grid_source: iea_2024
+  total_kgco2e:
+    low: 5.12
+    central: 10.24
+    high: 20.48
+  per_ai_commit_gco2e:
+    low: 6.1
+    central: 12.2
+    high: 24.4
+  by_tool:
+    - name: GitHub Copilot
+      kgco2e_central: 6.14
+    - name: Cursor
+      kgco2e_central: 1.84
+    - name: Claude Code
+      kgco2e_central: 2.26
+compliance:
+  csrd: true
+  sec_climate_rules: true
+  cdp: true
+  ghg_protocol_scope: "Scope 3, Category 1"
+  reporting_period: "2025-01-01 to 2026-04-15"
